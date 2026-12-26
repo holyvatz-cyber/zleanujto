@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZLEANUJTO — Lean. Strategie. Lidé.</title>
+<meta name="description" content="Pomáhám firmám zlepšovat procesy, rozvíjet lidi a proměnit dobré nápady v něco, co se dá skutečně používat. Lean konzultant a trenér Václav Holý.">
+<meta property="og:title" content="ZLEANUJTO — Lean. Strategie. Lidé.">
+<meta property="og:description" content="Dělejme věci jednodušeji, chytřeji a lépe. Consulting, tréninky a eventy s přesahem.">
+<meta property="og:image" content="https://zleanujto.cz/images/vaclav-holy.jpg">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"ZLEANUJTO","url":"https://zleanujto.cz","email":"info@zleanujto.cz","founder":{"@type":"Person","name":"Václav Holý","jobTitle":"Lean Six Sigma Black Belt, konzultant a trenér","email":"vaclav.holy@zleanujto.cz","sameAs":["https://www.linkedin.com/in/holyvac"]},"areaServed":"CZ","description":"Continuous Improvement, strategie Hoshin Kanri, řízení změn, tréninky KATA a DMAIC, Lean eventy."}
+</script>
+<style>
+:root{--background:#f8f7f3;--foreground:#101a2d;--paper:#fffdf7;--navy:#101a2d;--signal:#ffca3a;--coral:#f07b5b;--mint:#35bca7;--sky:#74b9f5;--lilac:#b89cff;--border:#dcdedc;--radius:.7rem}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;background:var(--background);color:var(--foreground);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--signal)}
+.eyebrow.dark{color:#a37900}
+h1,h2,h3{font-weight:900;line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.5vw,3.4rem);margin:.6rem 0 1rem}
+section{padding:96px 0}
+.dark-bg{background:var(--navy);color:#fff}
+.alt-bg{background:#efeee8}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.4rem;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .2s,box-shadow .2s;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--signal);color:var(--navy)}
+.btn.primary:hover{box-shadow:0 8px 24px rgba(255,202,58,.35)}
+.btn.ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn.ghost.on-light{border-color:var(--navy);color:var(--navy)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(248,247,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:900;letter-spacing:.06em;text-decoration:none}
+.logo i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--signal);margin-left:4px}
+nav{display:flex;gap:28px;align-items:center}
+nav a{text-decoration:none;font-size:.92rem;font-weight:600}
+nav a:hover{color:#a37900}
+nav .btn{padding:.55rem 1.1rem}
+@media(max-width:760px){nav a:not(.btn){display:none}}
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:80px 0 96px;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6vw,5rem);margin:1rem 0 1.4rem}
+.hero h1 em{font-style:normal;color:var(--signal);position:relative;white-space:nowrap}
+.hero p.lead{font-size:1.15rem;color:#d3d9e6;max-width:34rem}
+.hero .ci{color:var(--signal);margin:1rem 0 2rem;font-size:.95rem}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.tags{display:flex;gap:22px;flex-wrap:wrap;margin-top:2.2rem;font-size:.82rem;color:#aab4c8}
+.tags span::before{content:"";display:inline-block;width:7px;height:7px;background:var(--mint);margin-right:8px}
+.portrait{position:relative}
+.portrait img{width:100%;display:block;border-radius:6px;aspect-ratio:4/5;object-fit:cover}
+.portrait .cap{background:var(--navy);border:1px solid rgba(255,255,255,.14);padding:14px 18px;position:absolute;left:-24px;bottom:28px;border-radius:6px;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.portrait .cap b{display:block}
+.portrait .cap small{color:#aab4c8}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.portrait .cap{left:12px}}
+/* stats */
+.stats{background:var(--signal);color:var(--navy);padding:34px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{display:block;font-size:2.6rem;font-weight:900;line-height:1}
+.stats span{font-size:.85rem;font-weight:700}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,1fr)}}
+/* needs */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:2.4rem}
+.card{background:var(--paper);border:1px solid var(--border);border-radius:var(--radius);padding:28px;transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(16,26,45,.12);border-color:var(--navy)}
+.card::before{content:"";position:absolute;left:0;top:0;height:5px;width:100%;background:var(--c,var(--signal))}
+.card small{font-weight:700;letter-spacing:.12em;font-size:.72rem;color:#6a7284}
+.card h3{font-size:1.5rem;margin:.7rem 0}
+.card p{color:#4a5368;font-size:.95rem}
+.card a.more{display:inline-block;margin-top:1.1rem;font-weight:700;text-decoration:none;border-bottom:2px solid var(--c,var(--signal))}
+@media(max-width:1000px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+/* principle timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:3rem;position:relative}
+.steps::before{content:"";position:absolute;top:22px;left:0;height:3px;width:var(--line,0%);background:var(--signal);transition:width 1.6s ease}
+.steps::after{content:"";position:absolute;top:22px;left:0;height:3px;width:100%;background:rgba(255,255,255,.15);z-index:0}
+.step{position:relative;z-index:1;padding-right:24px}
+.step .n{width:46px;height:46px;border-radius:50%;background:var(--navy);border:3px solid var(--signal);display:grid;place-items:center;font-weight:900;color:var(--signal)}
+.step h3{font-size:1.3rem;margin:1.1rem 0 .4rem}
+.step p{color:#c4ccdb;font-size:.93rem}
+@media(max-width:800px){.steps{grid-template-columns:1fr;gap:28px}.steps::before,.steps::after{display:none}}
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.about .photo{position:sticky;top:96px}
+.about .photo img{width:100%;border-radius:6px;aspect-ratio:4/5;object-fit:cover;display:block}
+.about .photo .badge{position:absolute;right:-16px;top:24px;background:var(--signal);padding:10px 16px;font-weight:900;transform:rotate(3deg);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.about .intro{font-size:1.25rem;line-height:1.5;margin-bottom:1.4rem}
+.about p{margin-bottom:1rem;color:#33405a}
+.beliefs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:2rem 0}
+.belief{background:var(--paper);border:1px solid var(--border);border-left:5px solid var(--c);padding:18px 20px;border-radius:var(--radius)}
+.belief b{display:block;margin-bottom:.3rem}
+.belief span{font-size:.9rem;color:#4a5368}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:1rem 0 2rem}
+.chip{padding:.4rem .9rem;border:1.5px solid var(--navy);border-radius:999px;font-size:.84rem;font-weight:700}
+.chip.fill{background:var(--navy);color:#fff}
+.timeline{border-left:3px solid var(--navy);padding-left:22px;margin:1.5rem 0 2rem}
+.timeline div{position:relative;margin-bottom:1.1rem}
+.timeline div::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--signal);border:3px solid var(--navy)}
+.timeline b{display:block}
+.timeline span{color:#4a5368;font-size:.92rem}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.about{grid-template-columns:1fr}.about .photo{position:static;max-width:380px}.beliefs{grid-template-columns:1fr}}
+/* events */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;background:var(--navy);color:#fff;border-radius:12px;padding:56px;margin-top:2rem}
+.feature h3{font-size:2.4rem;margin:.6rem 0 1rem}
+.feature p{color:#c4ccdb;margin-bottom:1.4rem}
+.feature .viz{display:flex;flex-direction:column;gap:10px}
+.bar{height:46px;border-radius:6px;display:flex;align-items:center;padding:0 16px;font-weight:700;font-size:.9rem;color:var(--navy);transform:translateX(-30px);opacity:0;transition:all .7s}
+.reveal.in .bar{transform:none;opacity:1}
+.bar:nth-child(2){transition-delay:.12s}.bar:nth-child(3){transition-delay:.24s}.bar:nth-child(4){transition-delay:.36s}
+@media(max-width:900px){.feature{grid-template-columns:1fr;padding:32px}}
+.formats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:2.4rem}
+.formats .card h3{font-size:1.4rem}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:1rem}
+.meta span{font-size:.75rem;font-weight:700;background:#efeee8;padding:.25rem .7rem;border-radius:999px}
+@media(max-width:900px){.formats{grid-template-columns:1fr}}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.contact h2{color:#fff}
+.contact p.lead{color:#c4ccdb;margin-bottom:1.6rem}
+.clist a{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14);text-decoration:none;transition:padding .2s}
+.clist a:hover{padding-left:10px}
+.clist small{display:block;color:#8a95ad;font-size:.75rem;text-transform:uppercase;letter-spacing:.1em}
+.clist b{font-size:1.05rem}
+.ico{width:42px;height:42px;border-radius:50%;background:var(--signal);color:var(--navy);display:grid;place-items:center;font-weight:900;flex:none}
+form{background:var(--paper);color:var(--navy);padding:32px;border-radius:12px}
+form label{display:block;font-weight:700;font-size:.85rem;margin:0 0 .35rem}
+form input,form textarea,form select{width:100%;padding:.8rem .9rem;border:1.5px solid var(--border);border-radius:6px;font:inherit;margin-bottom:1rem;background:#fff}
+form input:focus,form textarea:focus,form select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(255,202,58,.5)}
+form .note{font-size:.8rem;color:#6a7284;margin-top:.8rem}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+footer{background:#0a1120;color:#8a95ad;padding:28px 0;font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:#cfd6e6}
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal,.bar{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.sticky-cta{position:fixed;right:18px;bottom:18px;z-index:60;transform:translateY(120px);transition:transform .4s}
+.sticky-cta.show{transform:none}
+.sticky-cta .btn{box-shadow:0 10px 30px rgba(16,26,45,.35)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">ZLEANUJTO<i></i></a>
+    <nav>
+      <a href="#consulting">Consulting</a>
+      <a href="#events">Events</a>
+      <a href="#o-mne">O mně</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn primary" href="#kontakt">Poptávka</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-top:80px">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Lean / Strategie / Rozvoj lidí / Eventy</div>
+      <h1>Dělejme věci <em>jednodušeji,</em> chytřeji a lépe.</h1>
+      <p class="lead">Pomáhám firmám zlepšovat procesy, rozvíjet lidi a proměnit dobré nápady v něco, co se dá skutečně používat.</p>
+      <p class="ci">CI = Continuous Improvement — neustálé zlepšování.</p>
+      <div class="actions">
+        <a class="btn primary" href="#consulting">Zlepšit firmu ↗</a>
+        <a class="btn ghost" href="#events">Zapojit tým ↗</a>
+      </div>
+      <div class="tags"><span>Praktické poradenství</span><span>Rozvoj dovedností</span><span>Eventy s přesahem</span></div>
+    </div>
+    <div class="portrait">
+      <img src="https://zleanujto.cz/images/vaclav-holy.jpg" alt="Václav Holý, Lean Six Sigma Black Belt, konzultant a trenér">
+      <div class="cap"><b>Václav Holý</b><small>Lean Six Sigma Black Belt · Konzultant a trenér</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div><b data-count="12" data-suffix="+">0</b><span>let zlepšování v praxi</span></div>
+    <div><b data-count="4">0</b><span>typy prostředí: strojírenství, stavebnictví, nevýroba, nezisk</span></div>
+    <div><b data-count="3">0</b><span>cesty k řešení: consulting, tréninky, eventy</span></div>
+    <div><b data-count="4">0</b><span>kroky, které drží změnu při životě</span></div>
+  </div>
+</div>
+
+<section id="consulting">
+  <div class="wrap">
+    <div class="eyebrow dark reveal">Co potřebujete vyřešit?</div>
+    <h2 class="reveal">Nezačínejte u služby.<br>Začněte u potřeby.</h2>
+    <p class="reveal" style="max-width:40rem;color:#4a5368">ZLEANUJTO propojuje neustálé zlepšování, podnikovou strategii a rozvoj lidí. Pomohu i s rozhodnutím, které procesy dává smysl digitalizovat.</p>
+    <div class="grid4">
+      <div class="card reveal" style="--c:var(--signal)"><small>01 / ZLEPŠIT FIRMU</small><h3>Consulting</h3><p>Continuous Improvement, strategie s Hoshin Kanri, řízení změn MOC a efektivní Skills Management.</p><a class="more" href="#kontakt">Probrat zadání →</a></div>
+      <div class="card reveal" style="--c:var(--coral)"><small>02 / ZAPOJIT TÝM</small><h3>Events &amp; Engagement</h3><p>Zážitkové workshopy a teambuildingy, které spojují lidi s tím, jak se práce opravdu dělá.</p><a class="more" href="#events">Prozkoumat →</a></div>
+      <div class="card reveal" style="--c:var(--mint)"><small>03 / ZVOLIT SPRÁVNÝ SMĚR</small><h3>Poradenství k digitalizaci</h3><p>Co digitalizovat, s jakým přínosem a v jakém pořadí. Posouzení procesů a příprava zadání pro IT nebo dodavatele.</p><a class="more" href="#kontakt">Probrat zadání →</a></div>
+      <div class="card reveal" style="--c:var(--lilac)"><small>04 / ROZVÍJET LIDI</small><h3>Tréninky a workshopy</h3><p>KATA koučování, KATA zlepšování, projektové řízení s DMAIC a praktický trénink Lean a řešení problémů.</p><a class="more" href="#kontakt">Domluvit trénink →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark-bg" id="princip">
+  <div class="wrap">
+    <div class="eyebrow reveal">Princip ZLEANUJTO</div>
+    <h2 class="reveal">Nejde jen o to vědět, co dělat.</h2>
+    <p class="reveal" style="color:#c4ccdb;max-width:38rem">Dobré řešení musí být srozumitelné, použitelné a schopné přežít první nadšení.</p>
+    <div class="steps reveal" id="steps">
+      <div class="step"><div class="n">1</div><h3>Diagnostikujeme</h3><p>Pochopíme problém, kontext a příčiny — ne pouze symptom.</p></div>
+      <div class="step"><div class="n">2</div><h3>Navrhneme</h3><p>Vytvoříme řešení, které dává smysl lidem, procesu i výsledku.</p></div>
+      <div class="step"><div class="n">3</div><h3>Implementujeme</h3><p>Dostaneme změnu z prezentace do každodenní práce.</p></div>
+      <div class="step"><div class="n">4</div><h3>Udržíme</h3><p>Nastavíme standard, rytmus a vlastnictví, které vydrží.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="o-mne" class="alt-bg">
+  <div class="wrap about">
+    <div class="photo reveal">
+      <img src="https://zleanujto.cz/images/vaclav-holy.jpg" alt="Václav Holý" loading="lazy">
+      <div class="badge">Lean Six Sigma Black Belt</div>
+    </div>
+    <div>
+      <div class="eyebrow dark reveal">O mně</div>
+      <h2 class="reveal">Rád věci zjednodušuji. A pak je dotáhnu do konce.</h2>
+      <p class="intro reveal">Jmenuji se Václav Holý a víc než 12 let pomáhám firmám zlepšovat to, jak pracují — od montážních linek po týmy, které nevyrábí nic hmatatelného.</p>
+      <p class="reveal">Prošel jsem strojírenstvím a budováním montážních linek, výrobou pro stavebnictví, nevýrobním sektorem i neziskovou organizací. Všude jsem viděl totéž: nejlepší nápady nepadají na chybějících nástrojích, ale na tom, že je nikdo nepřevede do každodenní práce. To je místo, kde pracuji nejraději.</p>
+      <p class="reveal">Proto spojuji metodiku (Lean, KATA, DMAIC, Hoshin Kanri) s tím, co ji drží naživu: lidmi, vedením a kulturou práce.</p>
+
+      <div class="beliefs reveal">
+        <div class="belief" style="--c:var(--signal)"><b>Začínám u lidí přímo v provozu</b><span>Proces nejlépe znají ti, kdo v něm pracují. Bez nich zůstane každé řešení na papíře.</span></div>
+        <div class="belief" style="--c:var(--coral)"><b>Standard před nadšením</b><span>Změna se počítá, až když přežije první týdny. Proto řeším rytmus a vlastnictví.</span></div>
+        <div class="belief" style="--c:var(--mint)"><b>Méně slajdů, víc zkušenosti</b><span>Tým se naučí víc, když si věci zažije. Proto eventy, hry a workshopy.</span></div>
+        <div class="belief" style="--c:var(--lilac)"><b>Digitalizace až po procesu</b><span>Nejdřív pochopit a zjednodušit, pak teprve přenést do systému.</span></div>
+      </div>
+
+      <h3 class="reveal" style="font-size:1.3rem">S čím pomáhám</h3>
+      <div class="chips reveal">
+        <span class="chip fill">Lean Six Sigma Black Belt</span><span class="chip">Hoshin Kanri</span><span class="chip">KATA</span><span class="chip">DMAIC</span><span class="chip">Řízení změn (MOC)</span><span class="chip">Skills Management</span><span class="chip">Facilitace</span><span class="chip">Digitalizace procesů</span>
+      </div>
+
+      <h3 class="reveal" style="font-size:1.3rem">Kde jsem zlepšoval</h3>
+      <div class="timeline reveal">
+        <div><b>Strojírenství</b><span>Budování a zlepšování montážních linek</span></div>
+        <div><b>Výroba pro stavebnictví</b><span>Procesy, standardy a kultura neustálého zlepšování</span></div>
+        <div><b>Nevýrobní sektor</b><span>Lean mimo halu: administrativa, služby, týmová spolupráce</span></div>
+        <div><b>Nezisková organizace</b><span>Zlepšování tam, kde rozhodují lidé a hodnoty, ne marže</span></div>
+      </div>
+
+      <div class="links reveal">
+        <a class="btn primary" href="#kontakt">Napište mi ↗</a>
+        <a class="btn ghost on-light" href="https://www.linkedin.com/in/holyvac" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--
+  SEKCE REFERENCÍ — odkomentujte, až budete mít schválené citace klientů (jméno, role, firma).
+  <section><div class="wrap"><div class="eyebrow dark">Reference</div><h2>Co říkají klienti</h2>
+    <div class="grid4"> <div class="card"><p>„Citace klienta.“</p><small>Jméno, role, firma</small></div> </div></div></section>
+-->
+
+<section id="events">
+  <div class="wrap">
+    <div class="eyebrow dark reveal">Autorský event formát</div>
+    <h2 class="reveal">Když chcete, aby si tým něco opravdu zažil.</h2>
+    <p class="reveal" style="max-width:42rem;color:#4a5368">Lean a engagement nemusí být další prezentace. Eventy připravuji tak, aby lidé společně viděli proces, pojmenovali tření a odnesli si zkušenost, která má vztah k jejich práci.</p>
+
+    <div class="feature reveal">
+      <div>
+        <div class="eyebrow">Dvoudenní tréninkový program</div>
+        <h3>Achillovy paty procesů</h3>
+        <p>První den tým popíše a zmapuje proces. Druhý den v něm hledá plýtvání, zkoumá příčiny a navrhuje opatření. Hry, spolupráce a praktické workshopy.</p>
+        <a class="btn primary" href="#kontakt">Najděme místo, kde to v procesu bolí ↗</a>
+      </div>
+      <div class="viz" aria-hidden="true">
+        <div class="bar" style="background:var(--sky)">Den 1 · Popis a mapování procesu</div>
+        <div class="bar" style="background:var(--mint)">Den 1 · Týmové hry a workshopy</div>
+        <div class="bar" style="background:var(--signal)">Den 2 · Plýtvání a příčiny</div>
+        <div class="bar" style="background:var(--coral)">Den 2 · Návrh opatření</div>
+      </div>
+    </div>
+
+    <div class="formats">
+      <div class="card reveal" style="--c:var(--signal)"><small>01</small><h3>Achillovy paty procesů</h3><p>Dvoudenní trénink s týmovými hrami a workshopy. Od popisu a mapování procesu přes rozpoznání plýtvání až po návrh nápravných opatření.</p><div class="meta"><span>2 dny</span><span>Lean</span><span>Týmové workshopy</span></div></div>
+      <div class="card reveal" style="--c:var(--coral)"><small>02</small><h3>Lean Challenge</h3><p>Soutěžní workshop pro týmy, které si chtějí na vlastní kůži vyzkoušet vliv toku, standardu, vizualizace a spolupráce na výsledek.</p><div class="meta"><span>Workshop</span><span>Spolupráce</span><span>Zlepšování</span></div></div>
+      <div class="card reveal" style="--c:var(--mint)"><small>03</small><h3>Engagement Lab</h3><p>Facilitovaný program pro hledání toho, co lidem pomáhá odvádět dobrou práci — a co jim v tom naopak každý den překáží.</p><div class="meta"><span>Engagement</span><span>Leadership</span><span>Naslouchání</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark-bg" id="kontakt">
+  <div class="wrap contact">
+    <div>
+      <div class="eyebrow reveal">Další krok</div>
+      <h2 class="reveal">Máte něco, co chcete zlepšit? Nebo chcete, aby se tým posunul?</h2>
+      <p class="lead reveal">Napište mi pár vět o situaci. Společně najdeme další krok v poradenství, rozvoji lidí nebo týmovém programu.</p>
+      <div class="clist reveal">
+        <a href="mailto:vaclav.holy@zleanujto.cz"><span class="ico">@</span><span><small>Přímo mně</small><b>vaclav.holy@zleanujto.cz</b></span></a>
+        <a href="mailto:info@zleanujto.cz"><span class="ico">✉</span><span><small>Obecné dotazy</small><b>info@zleanujto.cz</b></span></a>
+        <a href="https://www.linkedin.com/in/holyvac" target="_blank" rel="noopener"><span class="ico">in</span><span><small>LinkedIn</small><b>linkedin.com/in/holyvac</b></span></a>
+      </div>
+    </div>
+    <form id="f" class="reveal">
+      <label for="name">Jméno</label><input id="name" required autocomplete="name">
+      <label for="mail">E-mail</label><input id="mail" type="email" required autocomplete="email">
+      <label for="co">Firma (nepovinné)</label><input id="co" autocomplete="organization">
+      <label for="topic">O co máte zájem?</label>
+      <select id="topic"><option>Consulting</option><option>Event nebo workshop</option><option>Tréninky (KATA, DMAIC, Lean)</option><option>Digitalizace procesů</option><option>Zatím nevím, chci to probrat</option></select>
+      <label for="msg">Pár vět o situaci</label><textarea id="msg" rows="4" required></textarea>
+      <button class="btn primary" type="submit" style="width:100%;justify-content:center">Odeslat poptávku ↗</button>
+      <p class="note">Otevře se váš e-mailový program s předvyplněnou zprávou. Odpovídám obvykle do 1 pracovního dne.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> ZLEANUJTO · Václav Holý</span>
+    <span><a href="mailto:info@zleanujto.cz">info@zleanujto.cz</a> · <a href="https://www.linkedin.com/in/holyvac" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="cta"><a class="btn primary" href="#kontakt">Domluvit konzultaci ↗</a></div>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// timeline line
+const steps=document.getElementById('steps');
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){steps.style.setProperty('--line','100%');o.disconnect()}}),{threshold:.4}).observe(steps);
+// counters
+const cio=new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting)return;o.unobserve(e.target);const el=e.target,end=+el.dataset.count,suf=el.dataset.suffix||'',t0=performance.now();
+ (function tick(t){const p=Math.min((t-t0)/1200,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)))+(p===1?suf:'');if(p<1)requestAnimationFrame(tick)})(t0)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+// sticky CTA
+const cta=document.getElementById('cta'),contact=document.getElementById('kontakt');
+addEventListener('scroll',()=>{const past=scrollY>700,atContact=contact.getBoundingClientRect().top<innerHeight*.7;cta.classList.toggle('show',past&&!atContact)},{passive:true});
+// mailto form
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const body=`Jméno: ${v('name')}\nE-mail: ${v('mail')}\nFirma: ${v('co')||'-'}\nZájem: ${v('topic')}\n\n${v('msg')}`;
+ location.href='mailto:info@zleanujto.cz?subject='+encodeURIComponent('Poptávka z webu: '+v('topic'))+'&body='+encodeURIComponent(body)});
+</script>
+</body>
+</html>
