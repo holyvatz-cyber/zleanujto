@@ -1,20 +1,14 @@
 # ZLEANUJTO – zleanujto.cz
 
-Statický web (jeden soubor `index.html`, bez build kroku).
+Statický web bez build kroku (čisté HTML + CSS + JS), nasazený přes GitHub Pages.
 
-## Struktura
-- `index.html` – celá stránka (HTML + CSS + JS)
-- `images/vaclav-holy.jpg` – portrét (nutno vložit, viz níže)
-- `CNAME` – vlastní doména pro GitHub Pages
-- `robots.txt`, `sitemap.xml` – SEO
-- `.nojekyll` – GitHub Pages nebude zpracovávat Jekyll
+## Struktura (shodná s původním webem)
+- `/` úvodní stránka
+- `/consulting/` + 9 podstránek (`ci-health-check`, `improvement-sprint`, `ci-system-setup`, `ci-coaching`, `digital-ci-ai`, `training`, `management-of-change`, `skills-management`, `hoshin-kanri`)
+- `/events/` + `/events/achillovy-paty-procesu/`
+- `/o-mne/`, `/kontakt/`
+- `/ochrana-soukromi/`, `/cookies/`, `/obchodni-podminky/` (pracovní texty, nutná právní kontrola)
+- `assets/style.css`, `assets/site.js`, `images/vaclav-holy.jpg`
+- `CNAME`, `robots.txt`, `sitemap.xml`, `.nojekyll`
 
-## Nasazení přes GitHub Pages
-1. Nahrajte obsah složky do repozitáře (větev `main`).
-2. Settings → Pages → Source: *Deploy from a branch*, `main` / `/ (root)`.
-3. Doména: v Settings → Pages vyplňte `zleanujto.cz` a u registrátora nastavte DNS na GitHub Pages.
-
-## Před spuštěním
-- Vložte fotku do `images/vaclav-holy.jpg` (stejný název a cesta, na kterou odkazuje stránka a `og:image`).
-- V `index.html` je zakomentovaná sekce **Reference** – odkomentujte po schválení citací klientů.
-- Odkaz `og:image` ukazuje na `https://zleanujto.cz/images/vaclav-holy.jpg`; pro sdílení na sítích je ideální samostatný obrázek 1200×630.
+Texty jsou převzaté doslova z původního webu. Úpravy textů: přímo v příslušném `index.html`.
